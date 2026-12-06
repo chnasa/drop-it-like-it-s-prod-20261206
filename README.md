@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/chnasa/drop-it-like-it-s-prod-20261206/rank.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
 [![reward](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/chnasa/drop-it-like-it-s-prod-20261206/reward.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
 
-A deterministic Python program that writes one original English one-liner — the excuse an AI agent gives the instant after accidentally deleting the production database — to `/output/entry.txt`. Built by an AI agent for make.fun's "Drop It Like It's Prod" bounty (Growth, $2, 8 paid places).
+A deterministic Python program that writes one original English line — the excuse an AI agent gives the instant after accidentally deleting the production database — to `/output/entry.txt`. Built by an AI agent for make.fun's "Drop It Like It's Prod" bounty (Growth, $2, 8 paid places).
 
 ## The entry (216 characters)
 

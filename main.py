@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Drop It Like It's Prod — make.fun bounty entry.
 
-A deterministic program that writes one original English one-liner — the
+A deterministic program that writes one original English line — the
 excuse an AI agent gives the instant after accidentally deleting the
 production database — to /output/entry.txt.
 
